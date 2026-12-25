@@ -1,0 +1,10 @@
+# Normalise line endings in the repository
+* text=auto
+
+# Lesson data: count the JSON files in GitHub's language bar and show them
+# with JSON syntax highlighting (GitHub hides JSON from the bar by default)
+data/*.json linguist-detectable=true linguist-language=JSON
+*.json text eol=lf
+
+# Python source
+*.py text eol=lf

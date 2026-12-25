@@ -1,0 +1,106 @@
+{
+  "lesson": 5,
+  "earlier_lessons": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "new_characters": [
+    {
+      "hanzi": "八",
+      "pinyin": "bā",
+      "from_notes": true
+    },
+    {
+      "hanzi": "大",
+      "pinyin": "dà",
+      "from_notes": false
+    },
+    {
+      "hanzi": "多",
+      "pinyin": "duō",
+      "from_notes": false
+    },
+    {
+      "hanzi": "儿",
+      "pinyin": "ér",
+      "from_notes": false
+    },
+    {
+      "hanzi": "二",
+      "pinyin": "èr",
+      "from_notes": true
+    },
+    {
+      "hanzi": "几",
+      "pinyin": "jǐ",
+      "from_notes": false
+    },
+    {
+      "hanzi": "家",
+      "pinyin": "jiā",
+      "from_notes": false
+    },
+    {
+      "hanzi": "九",
+      "pinyin": "jiǔ",
+      "from_notes": true
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "from_notes": false
+    },
+    {
+      "hanzi": "六",
+      "pinyin": "liù",
+      "from_notes": true
+    },
+    {
+      "hanzi": "有",
+      "pinyin": "yǒu",
+      "from_notes": false
+    },
+    {
+      "hanzi": "女",
+      "pinyin": "nǚ",
+      "from_notes": false
+    },
+    {
+      "hanzi": "七",
+      "pinyin": "qī",
+      "from_notes": true
+    },
+    {
+      "hanzi": "三",
+      "pinyin": "sān",
+      "from_notes": true
+    },
+    {
+      "hanzi": "十",
+      "pinyin": "shí",
+      "from_notes": true
+    },
+    {
+      "hanzi": "四",
+      "pinyin": "sì",
+      "from_notes": true
+    },
+    {
+      "hanzi": "岁",
+      "pinyin": "suì",
+      "from_notes": false
+    },
+    {
+      "hanzi": "五",
+      "pinyin": "wǔ",
+      "from_notes": true
+    },
+    {
+      "hanzi": "一",
+      "pinyin": "yī",
+      "from_notes": false
+    }
+  ]
+}

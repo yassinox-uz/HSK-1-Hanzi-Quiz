@@ -1,0 +1,64 @@
+{
+  "lesson": 13,
+  "earlier_lessons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "new_characters": [
+    {
+      "hanzi": "打",
+      "pinyin": "dǎ",
+      "from_notes": false
+    },
+    {
+      "hanzi": "话",
+      "pinyin": "huà",
+      "from_notes": false
+    },
+    {
+      "hanzi": "视",
+      "pinyin": "shì",
+      "from_notes": false
+    },
+    {
+      "hanzi": "睡",
+      "pinyin": "shuì",
+      "from_notes": false
+    },
+    {
+      "hanzi": "觉",
+      "pinyin": "jiào",
+      "from_notes": false
+    },
+    {
+      "hanzi": "喂",
+      "pinyin": "wèi",
+      "from_notes": false
+    },
+    {
+      "hanzi": "喜",
+      "pinyin": "xǐ",
+      "from_notes": false
+    },
+    {
+      "hanzi": "欢",
+      "pinyin": "huān",
+      "from_notes": false
+    },
+    {
+      "hanzi": "习",
+      "pinyin": "xí",
+      "from_notes": false
+    }
+  ]
+}

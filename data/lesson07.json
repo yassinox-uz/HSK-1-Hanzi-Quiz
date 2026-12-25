@@ -1,0 +1,78 @@
+{
+  "lesson": 7,
+  "earlier_lessons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "new_characters": [
+    {
+      "hanzi": "号",
+      "pinyin": "hào",
+      "from_notes": false
+    },
+    {
+      "hanzi": "今",
+      "pinyin": "jīn",
+      "from_notes": false
+    },
+    {
+      "hanzi": "天",
+      "pinyin": "tiān",
+      "from_notes": false
+    },
+    {
+      "hanzi": "看",
+      "pinyin": "kàn",
+      "from_notes": false
+    },
+    {
+      "hanzi": "明",
+      "pinyin": "míng",
+      "from_notes": false
+    },
+    {
+      "hanzi": "请",
+      "pinyin": "qǐng",
+      "from_notes": false
+    },
+    {
+      "hanzi": "去",
+      "pinyin": "qù",
+      "from_notes": false
+    },
+    {
+      "hanzi": "书",
+      "pinyin": "shū",
+      "from_notes": false
+    },
+    {
+      "hanzi": "星",
+      "pinyin": "xīng",
+      "from_notes": false
+    },
+    {
+      "hanzi": "期",
+      "pinyin": "qī",
+      "from_notes": false
+    },
+    {
+      "hanzi": "校",
+      "pinyin": "xiào",
+      "from_notes": false
+    },
+    {
+      "hanzi": "月",
+      "pinyin": "yuè",
+      "from_notes": false
+    },
+    {
+      "hanzi": "昨",
+      "pinyin": "zuó",
+      "from_notes": false
+    }
+  ]
+}

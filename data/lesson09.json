@@ -1,0 +1,65 @@
+{
+  "lesson": 9,
+  "earlier_lessons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "new_characters": [
+    {
+      "hanzi": "爸",
+      "pinyin": "bà",
+      "from_notes": false
+    },
+    {
+      "hanzi": "工",
+      "pinyin": "gōng",
+      "from_notes": false
+    },
+    {
+      "hanzi": "作",
+      "pinyin": "zuò",
+      "from_notes": false
+    },
+    {
+      "hanzi": "狗",
+      "pinyin": "gǒu",
+      "from_notes": false
+    },
+    {
+      "hanzi": "猫",
+      "pinyin": "māo",
+      "from_notes": false
+    },
+    {
+      "hanzi": "在",
+      "pinyin": "zài",
+      "from_notes": false
+    },
+    {
+      "hanzi": "小",
+      "pinyin": "xiǎo",
+      "from_notes": false
+    },
+    {
+      "hanzi": "医",
+      "pinyin": "yī",
+      "from_notes": false
+    },
+    {
+      "hanzi": "院",
+      "pinyin": "yuàn",
+      "from_notes": false
+    },
+    {
+      "hanzi": "椅",
+      "pinyin": "yǐ",
+      "from_notes": false
+    }
+  ]
+}

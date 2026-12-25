@@ -1,0 +1,109 @@
+{
+  "lesson": 8,
+  "earlier_lessons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "new_characters": [
+    {
+      "hanzi": "杯",
+      "pinyin": "bēi",
+      "from_notes": false
+    },
+    {
+      "hanzi": "子",
+      "pinyin": "zi",
+      "from_notes": false
+    },
+    {
+      "hanzi": "茶",
+      "pinyin": "chá",
+      "from_notes": false
+    },
+    {
+      "hanzi": "吃",
+      "pinyin": "chī",
+      "from_notes": false
+    },
+    {
+      "hanzi": "少",
+      "pinyin": "shǎo",
+      "from_notes": false
+    },
+    {
+      "hanzi": "饭",
+      "pinyin": "fàn",
+      "from_notes": false
+    },
+    {
+      "hanzi": "店",
+      "pinyin": "diàn",
+      "from_notes": false
+    },
+    {
+      "hanzi": "个",
+      "pinyin": "gè",
+      "from_notes": false
+    },
+    {
+      "hanzi": "喝",
+      "pinyin": "hē",
+      "from_notes": false
+    },
+    {
+      "hanzi": "块",
+      "pinyin": "kuài",
+      "from_notes": false
+    },
+    {
+      "hanzi": "买",
+      "pinyin": "mǎi",
+      "from_notes": false
+    },
+    {
+      "hanzi": "米",
+      "pinyin": "mǐ",
+      "from_notes": false
+    },
+    {
+      "hanzi": "那",
+      "pinyin": "nà",
+      "from_notes": false
+    },
+    {
+      "hanzi": "钱",
+      "pinyin": "qián",
+      "from_notes": false
+    },
+    {
+      "hanzi": "商",
+      "pinyin": "shāng",
+      "from_notes": false
+    },
+    {
+      "hanzi": "午",
+      "pinyin": "wǔ",
+      "from_notes": false
+    },
+    {
+      "hanzi": "下",
+      "pinyin": "xià",
+      "from_notes": false
+    },
+    {
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "from_notes": false
+    },
+    {
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "from_notes": false
+    }
+  ]
+}

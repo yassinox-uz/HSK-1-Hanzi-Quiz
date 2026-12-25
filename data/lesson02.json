@@ -1,0 +1,33 @@
+{
+  "lesson": 2,
+  "earlier_lessons": [
+    1
+  ],
+  "new_characters": [
+    {
+      "hanzi": "客",
+      "pinyin": "kè",
+      "from_notes": false
+    },
+    {
+      "hanzi": "气",
+      "pinyin": "qì",
+      "from_notes": false
+    },
+    {
+      "hanzi": "见",
+      "pinyin": "jiàn",
+      "from_notes": false
+    },
+    {
+      "hanzi": "谢",
+      "pinyin": "xiè",
+      "from_notes": false
+    },
+    {
+      "hanzi": "再",
+      "pinyin": "zài",
+      "from_notes": false
+    }
+  ]
+}

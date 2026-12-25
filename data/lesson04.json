@@ -1,0 +1,65 @@
+{
+  "lesson": 4,
+  "earlier_lessons": [
+    1,
+    2,
+    3
+  ],
+  "new_characters": [
+    {
+      "hanzi": "的",
+      "pinyin": "de",
+      "from_notes": false
+    },
+    {
+      "hanzi": "汉",
+      "pinyin": "hàn",
+      "from_notes": false
+    },
+    {
+      "hanzi": "语",
+      "pinyin": "yǔ",
+      "from_notes": false
+    },
+    {
+      "hanzi": "哪",
+      "pinyin": "nǎ",
+      "from_notes": false
+    },
+    {
+      "hanzi": "呢",
+      "pinyin": "ne",
+      "from_notes": false
+    },
+    {
+      "hanzi": "朋",
+      "pinyin": "péng",
+      "from_notes": false
+    },
+    {
+      "hanzi": "友",
+      "pinyin": "yǒu",
+      "from_notes": false
+    },
+    {
+      "hanzi": "谁",
+      "pinyin": "shéi",
+      "from_notes": false
+    },
+    {
+      "hanzi": "他",
+      "pinyin": "tā",
+      "from_notes": false
+    },
+    {
+      "hanzi": "她",
+      "pinyin": "tā",
+      "from_notes": false
+    },
+    {
+      "hanzi": "同",
+      "pinyin": "tóng",
+      "from_notes": false
+    }
+  ]
+}

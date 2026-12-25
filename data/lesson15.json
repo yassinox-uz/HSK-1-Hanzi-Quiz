@@ -1,0 +1,76 @@
+{
+  "lesson": 15,
+  "earlier_lessons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "new_characters": [
+    {
+      "hanzi": "出",
+      "pinyin": "chū",
+      "from_notes": false
+    },
+    {
+      "hanzi": "租",
+      "pinyin": "zū",
+      "from_notes": false
+    },
+    {
+      "hanzi": "车",
+      "pinyin": "chē",
+      "from_notes": false
+    },
+    {
+      "hanzi": "飞",
+      "pinyin": "fēi",
+      "from_notes": false
+    },
+    {
+      "hanzi": "机",
+      "pinyin": "jī",
+      "from_notes": false
+    },
+    {
+      "hanzi": "高",
+      "pinyin": "gāo",
+      "from_notes": false
+    },
+    {
+      "hanzi": "兴",
+      "pinyin": "xīng",
+      "from_notes": false
+    },
+    {
+      "hanzi": "年",
+      "pinyin": "nián",
+      "from_notes": false
+    },
+    {
+      "hanzi": "认",
+      "pinyin": "rèn",
+      "from_notes": false
+    },
+    {
+      "hanzi": "识",
+      "pinyin": "shí",
+      "from_notes": false
+    },
+    {
+      "hanzi": "听",
+      "pinyin": "tīng",
+      "from_notes": false
+    }
+  ]
+}

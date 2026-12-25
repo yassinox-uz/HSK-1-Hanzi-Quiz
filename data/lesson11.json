@@ -1,0 +1,62 @@
+{
+  "lesson": 11,
+  "earlier_lessons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "new_characters": [
+    {
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "from_notes": false
+    },
+    {
+      "hanzi": "影",
+      "pinyin": "yǐng",
+      "from_notes": false
+    },
+    {
+      "hanzi": "回",
+      "pinyin": "huí",
+      "from_notes": false
+    },
+    {
+      "hanzi": "时",
+      "pinyin": "shí",
+      "from_notes": false
+    },
+    {
+      "hanzi": "候",
+      "pinyin": "hòu",
+      "from_notes": false
+    },
+    {
+      "hanzi": "们",
+      "pinyin": "men",
+      "from_notes": false
+    },
+    {
+      "hanzi": "现",
+      "pinyin": "xiàn",
+      "from_notes": false
+    },
+    {
+      "hanzi": "中",
+      "pinyin": "zhōng",
+      "from_notes": false
+    },
+    {
+      "hanzi": "住",
+      "pinyin": "zhù",
+      "from_notes": false
+    }
+  ]
+}

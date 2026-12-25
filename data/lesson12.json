@@ -1,0 +1,73 @@
+{
+  "lesson": 12,
+  "earlier_lessons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "new_characters": [
+    {
+      "hanzi": "爱",
+      "pinyin": "ài",
+      "from_notes": false
+    },
+    {
+      "hanzi": "来",
+      "pinyin": "lái",
+      "from_notes": false
+    },
+    {
+      "hanzi": "冷",
+      "pinyin": "lěng",
+      "from_notes": false
+    },
+    {
+      "hanzi": "果",
+      "pinyin": "guǒ",
+      "from_notes": false
+    },
+    {
+      "hanzi": "热",
+      "pinyin": "rè",
+      "from_notes": false
+    },
+    {
+      "hanzi": "水",
+      "pinyin": "shuǐ",
+      "from_notes": false
+    },
+    {
+      "hanzi": "太",
+      "pinyin": "tài",
+      "from_notes": false
+    },
+    {
+      "hanzi": "雨",
+      "pinyin": "yǔ",
+      "from_notes": false
+    },
+    {
+      "hanzi": "姐",
+      "pinyin": "jiě",
+      "from_notes": false
+    },
+    {
+      "hanzi": "些",
+      "pinyin": "xiē",
+      "from_notes": false
+    },
+    {
+      "hanzi": "样",
+      "pinyin": "yàng",
+      "from_notes": false
+    }
+  ]
+}

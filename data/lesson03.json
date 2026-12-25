@@ -1,0 +1,74 @@
+{
+  "lesson": 3,
+  "earlier_lessons": [
+    1,
+    2
+  ],
+  "new_characters": [
+    {
+      "hanzi": "叫",
+      "pinyin": "jiào",
+      "from_notes": false
+    },
+    {
+      "hanzi": "老",
+      "pinyin": "lǎo",
+      "from_notes": false
+    },
+    {
+      "hanzi": "师",
+      "pinyin": "shī",
+      "from_notes": false
+    },
+    {
+      "hanzi": "吗",
+      "pinyin": "ma",
+      "from_notes": false
+    },
+    {
+      "hanzi": "名",
+      "pinyin": "míng",
+      "from_notes": false
+    },
+    {
+      "hanzi": "字",
+      "pinyin": "zì",
+      "from_notes": false
+    },
+    {
+      "hanzi": "人",
+      "pinyin": "rén",
+      "from_notes": false
+    },
+    {
+      "hanzi": "什",
+      "pinyin": "shén",
+      "from_notes": false
+    },
+    {
+      "hanzi": "么",
+      "pinyin": "me",
+      "from_notes": false
+    },
+    {
+      "hanzi": "是",
+      "pinyin": "shì",
+      "from_notes": false
+    },
+    {
+      "hanzi": "学",
+      "pinyin": "xué",
+      "from_notes": false
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "from_notes": false
+    },
+    {
+      "hanzi": "生",
+      "pinyin": "shēng",
+      "from_notes": false
+    }
+  ]
+}

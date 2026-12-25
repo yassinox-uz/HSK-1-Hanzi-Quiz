@@ -1,0 +1,57 @@
+{
+  "lesson": 6,
+  "earlier_lessons": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "new_characters": [
+    {
+      "hanzi": "菜",
+      "pinyin": "cài",
+      "from_notes": false
+    },
+    {
+      "hanzi": "读",
+      "pinyin": "dú",
+      "from_notes": false
+    },
+    {
+      "hanzi": "很",
+      "pinyin": "hěn",
+      "from_notes": false
+    },
+    {
+      "hanzi": "会",
+      "pinyin": "huì",
+      "from_notes": false
+    },
+    {
+      "hanzi": "妈",
+      "pinyin": "mā",
+      "from_notes": false
+    },
+    {
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "from_notes": false
+    },
+    {
+      "hanzi": "写",
+      "pinyin": "xiě",
+      "from_notes": false
+    },
+    {
+      "hanzi": "怎",
+      "pinyin": "zěn",
+      "from_notes": false
+    },
+    {
+      "hanzi": "做",
+      "pinyin": "zuò",
+      "from_notes": false
+    }
+  ]
+}

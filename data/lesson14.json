@@ -1,0 +1,80 @@
+{
+  "lesson": 14,
+  "earlier_lessons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "new_characters": [
+    {
+      "hanzi": "东",
+      "pinyin": "dōng",
+      "from_notes": false
+    },
+    {
+      "hanzi": "西",
+      "pinyin": "xī",
+      "from_notes": false
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "from_notes": false
+    },
+    {
+      "hanzi": "分",
+      "pinyin": "fēn",
+      "from_notes": false
+    },
+    {
+      "hanzi": "钟",
+      "pinyin": "zhōng",
+      "from_notes": false
+    },
+    {
+      "hanzi": "开",
+      "pinyin": "kāi",
+      "from_notes": false
+    },
+    {
+      "hanzi": "漂",
+      "pinyin": "piāo",
+      "from_notes": false
+    },
+    {
+      "hanzi": "亮",
+      "pinyin": "liàng",
+      "from_notes": false
+    },
+    {
+      "hanzi": "苹",
+      "pinyin": "píng",
+      "from_notes": false
+    },
+    {
+      "hanzi": "先",
+      "pinyin": "xiān",
+      "from_notes": false
+    },
+    {
+      "hanzi": "衣",
+      "pinyin": "yī",
+      "from_notes": false
+    },
+    {
+      "hanzi": "服",
+      "pinyin": "fú",
+      "from_notes": false
+    }
+  ]
+}

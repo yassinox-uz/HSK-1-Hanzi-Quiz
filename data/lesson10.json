@@ -1,0 +1,76 @@
+{
+  "lesson": 10,
+  "earlier_lessons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "new_characters": [
+    {
+      "hanzi": "本",
+      "pinyin": "běn",
+      "from_notes": false
+    },
+    {
+      "hanzi": "电",
+      "pinyin": "diàn",
+      "from_notes": false
+    },
+    {
+      "hanzi": "脑",
+      "pinyin": "nǎo",
+      "from_notes": false
+    },
+    {
+      "hanzi": "和",
+      "pinyin": "hé",
+      "from_notes": false
+    },
+    {
+      "hanzi": "后",
+      "pinyin": "hòu",
+      "from_notes": false
+    },
+    {
+      "hanzi": "面",
+      "pinyin": "miàn",
+      "from_notes": false
+    },
+    {
+      "hanzi": "里",
+      "pinyin": "lǐ",
+      "from_notes": false
+    },
+    {
+      "hanzi": "能",
+      "pinyin": "néng",
+      "from_notes": false
+    },
+    {
+      "hanzi": "前",
+      "pinyin": "qián",
+      "from_notes": false
+    },
+    {
+      "hanzi": "上",
+      "pinyin": "shàng",
+      "from_notes": false
+    },
+    {
+      "hanzi": "桌",
+      "pinyin": "zhuō",
+      "from_notes": false
+    },
+    {
+      "hanzi": "坐",
+      "pinyin": "zuò",
+      "from_notes": false
+    }
+  ]
+}
