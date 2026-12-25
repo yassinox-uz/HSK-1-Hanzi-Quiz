@@ -41,4 +41,15 @@ python main.py
 
 - `main.py`: the quiz window.
 - `data/lesson01.json` to `data/lesson15.json`: the new characters of each lesson
-  (`hanzi`, `pinyin` with tones for reference,
+  (`hanzi`, `pinyin` with tones for reference, `from_notes`) and the list of earlier lessons.
+  Edit these files to add or correct characters; the quiz reads them at start-up.
+- `.gitattributes`: makes GitHub count the JSON files in the language bar and
+  highlight them as JSON.
+- `.gitignore`: keeps your personal `stats.json` out of the repository.
+- `stats.json`: created automatically; it records how often you get each character right or wrong.
+  Use **Reset my statistics** on the first screen to clear it.
+
+## What is not included
+
+Proper nouns (北京, 中国, 李月, and so on) and the starred words that the book marks
+as outside the syllabus (啊, 吧, 给, 好吃, 口, 您, 身体, 问, 也, 一起).
